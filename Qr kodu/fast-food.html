@@ -1,0 +1,169 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Başlıksız Belge</title>
+	<style>
+	
+	* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  background-color: red;
+}
+
+.menu-container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+.menu-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.category {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 16px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #ddd;
+}
+
+.product {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.product-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #f2f2f2;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-name {
+  font-size: 18px;
+  font-weight: 600;
+	color: white;
+}
+
+.product-desc {
+  font-size: 14px;
+  color: white;
+  margin: 3px 0;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .product-img {
+    width: 75px;
+    height: 75px;
+  }
+  .product-name {
+    font-size: 17px;
+  }
+  .product-price {
+    font-size: 16px;
+  }
+}
+
+	
+	</style>
+</head>
+
+<body>
+	
+	<div class="menu-container">
+  <h2 class="menu-title">Menü</h2>
+
+  <div class="category">Fast Food</div>
+
+		<div class="product">
+    <img src="resimler/faast- food/patates.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kızartılmış Patates</div>
+      <div class="product-desc">Yarım Porsiyon</div>
+      <div class="product-price">70 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/faast- food/patates.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kızartılmış Patates</div>
+      <div class="product-desc">Tam Porsiyon</div>
+      <div class="product-price">100 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/faast- food/gozleme.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kaşarlı Gözleme</div>
+      <div class="product-desc">Yufka Ekmegi</div>
+      <div class="product-price">160 ₺</div>
+    </div>
+  </div>
+		
+  <div class="product">
+    <img src="resimler/faast- food/gozleme.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Sucuklu Kaşarlı Gözleme</div>
+      <div class="product-desc">Yufka Ekmegi</div>
+      <div class="product-price">180 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/faast- food/kumru.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kumru</div>
+      <div class="product-desc">Sosis + Salam + Kaşar + Kornişon + Ketçap + Mayonez</div>
+      <div class="product-price">70 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/faast- food/gozleme.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Pizza Küçük Boy</div>
+      <div class="product-desc">Ketçap + Rendelenmiş Kaşar + Sucuk + Salam + Sosis + Yeşil & Kırmızı Biber + Zeytin + Mısır</div>
+      <div class="product-price">180 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/faast- food/pizza.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Pizza Büyük Boy</div>
+      <div class="product-desc">Ketçap + Rendelenmiş Kaşar + Sucuk + Salam + Sosis + Yeşil & Kırmızı Biber + Zeytin + Mısır</div>
+      <div class="product-price">200 ₺</div>
+    </div>
+  </div>
+		
+		<br>
+
+	<p style="text-align: center;color: white;" ><strong>NOT :</strong> Resimler temsilidir, afiyet olsun.</p>
+	<br>
+</body>
+</html>

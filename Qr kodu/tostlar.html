@@ -1,0 +1,189 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Başlıksız Belge</title>
+	<style>
+	
+	* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  background-color: red;
+}
+
+.menu-container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+.menu-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.category {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 16px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid #ddd;
+}
+
+.product {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.product-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #f2f2f2;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-name {
+  font-size: 18px;
+  font-weight: 600;
+	color: white;
+}
+
+.product-desc {
+  font-size: 14px;
+  color: white;
+  margin: 3px 0;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+}
+
+@media (max-width: 480px) {
+  .product-img {
+    width: 75px;
+    height: 75px;
+  }
+  .product-name {
+    font-size: 17px;
+  }
+  .product-price {
+    font-size: 16px;
+  }
+}
+
+	
+	</style>
+</head>
+
+<body>
+	
+	<div class="menu-container">
+  <h2 class="menu-title">Menü</h2>
+
+  <div class="category">Tostlar</div>
+
+		<div class="product">
+    <img src="resimler/tostlar/yumurtalı-tost.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Yumurtalı Tost</div>
+      <div class="product-desc">Ketçap + Biber + Tuz</div>
+      <div class="product-price">90 ₺</div>
+    </div>
+  </div>
+		
+  <div class="product">
+    <img src="resimler/tostlar/kasarlı-tost.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kaşarlı Tost</div>
+      <div class="product-desc">Ketçap + Biber + Tuz</div>
+      <div class="product-price">120 ₺</div>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="resimler/tostlar/sucuklu.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Sucuklu Tost</div>
+      <div class="product-desc">Ketçap + Biber + Tuz</div>
+      <div class="product-price">120 ₺</div>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="resimler/tostlar/sucuk-kasar.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Sucuk Kaşar Tost</div>
+      <div class="product-desc">Ketçap + Biber + Tuz</div>
+      <div class="product-price">140 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/tostlar/yumurtali-kasarli.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Yumurtalı Kaşarlı Tost</div>
+      <div class="product-desc">Ketçap + Biber + Tuz</div>
+      <div class="product-price">140 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/tostlar/yumurtali-sucuklu.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Yumurtalı Sucuklu Tost</div>
+      <div class="product-desc">Ketçap + Biber + Tuz</div>
+      <div class="product-price">140 ₺</div>
+    </div>
+  </div>
+		
+		
+  <div class="product">
+    <img src="resimler/tostlar/special.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Special Tost</div>
+      <div class="product-desc">Yumurta + Sucuk + Kaşar + Ketçap + Biber + Tuz</div>
+      <div class="product-price">150 ₺</div>
+    </div>
+  </div>
+
+		
+		<div class="product">
+    <img src="resimler/tostlar/kavurmalı.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kavurmalı Tost</div>
+      <div class="product-desc">Biber + Tuz</div>
+      <div class="product-price">150 ₺</div>
+    </div>
+  </div>
+		
+		<div class="product">
+    <img src="resimler/tostlar/kavurmalı.jpg" class="product-img">
+    <div class="product-info">
+      <div class="product-name">Kavurmalı Kaşarlı Tost</div>
+      <div class="product-desc">Biber + Tuz</div>
+      <div class="product-price">170 ₺</div>
+    </div>
+  </div>
+		
+		<br>
+
+	<p style="text-align: center;color: white;" ><strong>NOT :</strong> Resimler temsilidir, afiyet olsun.</p>
+	<br>
+</body>
+</html>
